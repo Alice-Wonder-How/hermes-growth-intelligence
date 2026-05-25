@@ -1,0 +1,19 @@
+# Secrets and local state
+.env
+*.env
+secrets.*
+*.key
+*.pem
+
+# Hermes/runtime outputs
+digests/
+.cache/
+*.log
+
+# Local publishing helper
+publish-to-github.sh
+
+# OS/editor
+.DS_Store
+.vscode/
+.idea/

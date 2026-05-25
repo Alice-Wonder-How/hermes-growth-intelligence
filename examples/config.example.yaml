@@ -1,0 +1,70 @@
+project:
+  name: "Example growth intelligence monitor"
+  owner: "Growth team"
+  timezone: "UTC"
+
+target:
+  name: "ExampleCo"
+  website: "https://example.com"
+  category: "AI workflow tools"
+  description: "A fictional company used for public examples."
+
+audience:
+  primary: "PMM"
+  secondary:
+    - "Growth"
+    - "Founder"
+    - "Product"
+
+cadence:
+  frequency: "weekly"
+  lookback_days: 7
+
+competitors:
+  - name: "VectorFlow"
+    type: "direct"
+    website: "https://example.com/vectorflow"
+    priority: high
+    sources:
+      - label: "Homepage"
+        url: "https://example.com/vectorflow"
+        type: "web"
+      - label: "Blog"
+        url: "https://example.com/vectorflow/blog"
+        type: "rss_or_web"
+      - label: "Pricing"
+        url: "https://example.com/vectorflow/pricing"
+        type: "web"
+  - name: "Northstar Labs"
+    type: "adjacent"
+    website: "https://example.com/northstar"
+    priority: medium
+    sources:
+      - label: "Changelog"
+        url: "https://example.com/northstar/changelog"
+        type: "rss_or_web"
+      - label: "Docs"
+        url: "https://example.com/northstar/docs"
+        type: "web"
+
+signals:
+  include:
+    - product_launch
+    - positioning_change
+    - pricing_packaging
+    - customer_story
+    - partnership
+    - funding
+    - hiring
+    - content_campaign
+    - integration
+  exclude:
+    - generic_social_engagement
+    - duplicate_syndication
+    - minor_copy_edits
+
+outputs:
+  markdown_digest: true
+  json_archive: false
+  max_top_signals: 5
+  include_low_confidence: false
